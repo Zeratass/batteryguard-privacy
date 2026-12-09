@@ -1,110 +1,101 @@
 <!doctype html>
 <html lang="de">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark light">
-<title>Datenschutz · Akku Wächter – Batterie-Alarm · Zeratas</title>
-<style>
-:root { --bg:#111315; --card:#1b1f22; --gold:#d4af37; --text:#f4f4f2; --muted:#bdc1c4; --border:#3c3b31; --link:#e7ca6c; }
-* { box-sizing:border-box; }
-html { scroll-behavior:smooth; }
-body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-main { max-width:900px; margin:auto; padding:32px 20px 64px; }
-header,section { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:24px; margin:0 0 18px; }
-h1 { color:var(--gold); font-size:2rem; line-height:1.2; margin:0 0 12px; }
-h2 { color:var(--gold); font-size:1.2rem; line-height:1.35; margin:0 0 10px; }
-p,ul { margin:0; color:var(--muted); }
-p + p, p + ul, ul + p { margin-top:12px; }
-ul { padding-left:1.3em; }
-li + li { margin-top:8px; }
-a { color:var(--link); overflow-wrap:anywhere; }
-code { overflow-wrap:anywhere; }
-.meta { color:var(--muted); }
-.language-switch { display:flex; gap:10px; margin:0 0 24px; }
-.language-switch a { border:1px solid var(--border); border-radius:999px; padding:7px 16px; text-decoration:none; font-weight:600; }
-.language-switch a[aria-current="true"] { background:var(--gold); color:#111315; border-color:var(--gold); }
-footer { color:var(--muted); padding:16px 4px; }
-[hidden] { display:none !important; }
-@media (max-width:520px) { main { padding:20px 12px 40px; } header,section { padding:20px; border-radius:14px; } h1 { font-size:1.65rem; } }
-@media (prefers-color-scheme:light) {
-  :root { --bg:#f4f2ec; --card:#fff; --gold:#826600; --text:#191b1d; --muted:#42474b; --border:#ddd6bf; --link:#6c5400; }
-  .language-switch a[aria-current="true"] { color:#fff; }
-}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Akku Wächter – Datenschutz / Privacy</title>
+  <style>
+    :root { --bg:#111315; --card:#1b1e21; --text:#f2f0ea; --muted:#bbb9b2; --gold:#d9ad52; --line:#35393d; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif; }
+    main { max-width:920px; margin:auto; padding:32px 20px 64px; }
+    nav, section { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; margin:18px 0; }
+    h1,h2,h3 { line-height:1.25; } h1 { color:var(--gold); } h2 { margin-top:0; } h3 { color:var(--gold); font-size:1.08rem; margin-top:30px; }
+    p,li { color:var(--text); } .muted { color:var(--muted); }
+    p + p, p + ul, ul + p { margin-top:12px; }
+    a { color:var(--gold); overflow-wrap:anywhere; } nav a { margin-right:20px; }
+    code { overflow-wrap:anywhere; } .lang { border-top:3px solid var(--gold); }
+    @media (max-width:520px) { main { padding:16px 12px 40px; } nav,section { padding:17px; } }
+  </style>
 </head>
-<body><main>
-<nav class="language-switch" aria-label="Sprachauswahl / Language selection">
-  <a href="#deutsch" data-language="de" aria-current="true">Deutsch</a>
-  <a href="#english" data-language="en" aria-current="false">English</a>
-</nav>
-
-<div id="deutsch" lang="de">
-<header><h1>Datenschutzerklärung</h1><p><strong>Akku Wächter – Batterie-Alarm</strong> · Paket <code>at.zeratas.batteryguard</code></p><p class="meta">Stand: 9. Dezember 2026 · App-Version 1.2.11</p></header>
-<section><h2>1. Verantwortlicher und Kontakt</h2><p>Verantwortlich für die durch Zeratas verarbeiteten Daten ist:<br><strong>Michael Hoppel</strong><br>Satzergraben 9<br>2193 Wilfersdorf<br>Österreich<br>E-Mail: <a href="mailto:support@zeratas.at">support@zeratas.at</a></p></section>
-<section><h2>2. Grundprinzip: lokale Nutzung ohne eigenen App-Server</h2><p>Akku Wächter – Batterie-Alarm benötigt kein Nutzerkonto und enthält keine Werbung sowie keine Analyse-, Tracking- oder Telemetriedienste. Zeratas betreibt für diese App keinen eigenen Server und keine Cloud-Synchronisation. Akkudaten und App-Einstellungen werden nicht an Zeratas übertragen. Die App selbst verwendet keine Cookies.</p><p>Netzwerkzugriffe im Zusammenhang mit der App beschränken sich auf die optionale Google-Play-Abrechnung sowie ausdrücklich von dir ausgelöste externe Funktionen, etwa das Öffnen des GitHub-Links oder das Versenden einer E-Mail über eine von dir gewählte App.</p></section>
-<section><h2>3. Lokal gespeicherte Einstellungen und Löschung</h2><p>Warnstufen, Alarmtonauswahl, Vibrations- und Countdown-Einstellungen sowie Farbwahl werden ausschließlich lokal auf deinem Gerät gespeichert. Battery Guard schließt eine Cloud-Sicherung dieser App-Daten aus. App-interne Daten werden bei der Deinstallation durch Android grundsätzlich entfernt. Von dir separat gespeicherte Audiodateien sowie bereits versendete E-Mails oder externe Backups werden dadurch nicht gelöscht.</p></section>
-<section><h2>4. Akkuüberwachung und Berechtigungen</h2><ul>
+<body>
+<main>
+  <h1>Akku Wächter – Datenschutz</h1>
+  <p class="muted">Stand: 9. Dezember 2026 · Version 1.2.11</p>
+  <p class="muted">Paket <code>at.zeratas.batteryguard</code></p>
+  <nav aria-label="Sprachnavigation"><a href="#deutsch">Deutsch</a><a href="#english">English</a></nav>
+  <section id="deutsch" class="lang" lang="de">
+    <h2>Datenschutzerklärung</h2>
+    <h3>1. Verantwortlicher und Kontakt</h3>
+    <p>Verantwortlich für die durch Zeratas verarbeiteten Daten ist:<br/><strong>Michael Hoppel</strong><br/>Satzergraben 9<br/>2193 Wilfersdorf<br/>Österreich<br/>E-Mail: <a href="mailto:support@zeratas.at">support@zeratas.at</a></p>
+    <h3>2. Grundprinzip: lokale Nutzung ohne eigenen App-Server</h3>
+    <p>Akku Wächter – Batterie-Alarm benötigt kein Nutzerkonto und enthält keine Werbung sowie keine Analyse-, Tracking- oder Telemetriedienste. Zeratas betreibt für diese App keinen eigenen Server und keine Cloud-Synchronisation. Akkudaten und App-Einstellungen werden nicht an Zeratas übertragen. Die App selbst verwendet keine Cookies.</p>
+    <p>Netzwerkzugriffe im Zusammenhang mit der App beschränken sich auf die optionale Google-Play-Abrechnung sowie ausdrücklich von dir ausgelöste externe Funktionen, etwa das Öffnen des GitHub-Links oder das Versenden einer E-Mail über eine von dir gewählte App.</p>
+    <h3>3. Lokal gespeicherte Einstellungen und Löschung</h3>
+    <p>Warnstufen, Alarmtonauswahl, Vibrations- und Countdown-Einstellungen sowie Farbwahl werden ausschließlich lokal auf deinem Gerät gespeichert. Battery Guard schließt eine Cloud-Sicherung dieser App-Daten aus. App-interne Daten werden bei der Deinstallation durch Android grundsätzlich entfernt. Von dir separat gespeicherte Audiodateien sowie bereits versendete E-Mails oder externe Backups werden dadurch nicht gelöscht.</p>
+    <h3>4. Akkuüberwachung und Berechtigungen</h3>
+    <ul>
 <li><strong>Vordergrunddienst und Benachrichtigungen:</strong> Überwachung des Akkuladestands im Hintergrund, Anzeige des aktuellen Status und Auslösung von Warnungen.</li>
 <li><strong>Start nach dem Neustart und nach App-Updates:</strong> Fortsetzung der Akkuüberwachung, ohne dass du die App erneut öffnen musst.</li>
 <li><strong>Vibration:</strong> Vibrationsalarm bei erreichten Warnstufen.</li>
 <li><strong>Von dir ausgewählte Audiodateien:</strong> Nur wenn du einen eigenen Alarmton auswählst. Die Datei wird ausschließlich lokal abgespielt.</li>
 <li><strong>Google Play Billing:</strong> Technische Abwicklung optionaler Spenden, sobald du den Spendenbereich öffnest. Die Abrechnungsbibliothek kann dazu systemseitig Netzwerkberechtigungen verwenden. Akkudaten und App-Einstellungen werden dadurch nicht übertragen.</li>
-</ul></section>
-<section><h2>5. Freiwillige Spenden über Google Play</h2><p>Optionale Spenden werden über Google Play Billing abgewickelt. Beim Öffnen des Spendenbereichs ruft die App Produktinformationen und Preise von Google Play ab. Zur Kaufabwicklung verarbeitet die App technische Angaben wie Produkt-ID, Kaufstatus und Kauftoken; das Kauftoken wird verwendet, um abgeschlossene Spenden zu konsumieren und erneute Spenden zu ermöglichen. Battery Guard speichert diese Kaufangaben nicht dauerhaft in den App-Einstellungen.</p><p>Die App erhält und speichert keine Karten-, Bankkonto- oder sonstigen Zahlungsdaten. Google verarbeitet die für den Kauf erforderlichen Daten in eigener Verantwortung nach den Google-Play-Bedingungen und der <a href="https://policies.google.com/privacy?hl=de" rel="noopener">Google-Datenschutzerklärung</a>. Alle App-Funktionen bleiben unabhängig von einer Spende verfügbar.</p></section>
-<section><h2>6. Support, Vorschläge und Diagnoseberichte</h2><p>Ein Diagnosebericht wird nicht automatisch versendet. Erst wenn du ihn ausdrücklich teilst, wird er an eine von dir gewählte E-Mail-App übergeben. Er kann App-Version, Android-Version, Gerätehersteller und -modell, Build-Kennung, lokale Einstellungen, Namen und Verweise ausgewählter Alarmtöne sowie aktuelle Protokolle des App-Prozesses enthalten. Prüfe diese Informationen vor dem Absenden.</p><p>Wenn du uns per E-Mail kontaktierst, erhalten wir deine Absenderadresse und die von dir übermittelten Inhalte. Wir verarbeiten diese Angaben ausschließlich zur Bearbeitung deiner Anfrage, für Support und zur Fehleranalyse. Rechtsgrundlagen sind – je nach Inhalt – die Durchführung vorvertraglicher oder vertraglicher Maßnahmen auf deine Anfrage sowie unser berechtigtes Interesse an Support, Fehlerbehebung und Missbrauchsverhinderung (Art. 6 Abs. 1 lit. b und f DSGVO).</p></section>
-<section><h2>7. Externe Dienste und Empfänger</h2><p>Für freiwillige Zahlungen gilt die <a href="https://policies.google.com/privacy?hl=de" rel="noopener">Google-Datenschutzerklärung</a>. Wenn du einen Diagnosebericht oder eine Supportanfrage versendest, werden die Daten durch deinen und unseren E-Mail-Anbieter verarbeitet. Der GitHub-Link öffnet erst nach deinem Antippen die GitHub-Seite in einer externen App oder einem Browser; dabei gilt zusätzlich die <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>.</p><p>Eine automatische Übermittlung an diese Dienste durch Battery Guard findet nicht statt. Eine Verbindung entsteht erst durch die entsprechende Funktion beziehungsweise deine ausdrückliche Aktion.</p></section>
-<section><h2>8. Speicherdauer und Datensicherheit</h2><p>Lokale App-Daten verbleiben auf deinem Gerät, bis du die App-Daten löschst oder die App deinstallierst. Support- und Diagnose-E-Mails bewahren wir nur so lange auf, wie dies für die Bearbeitung, anschließenden Support, Nachweiszwecke oder gesetzliche Aufbewahrungspflichten erforderlich ist. Du kannst über die oben genannte Kontaktadresse eine Löschung anfragen; gesetzliche Pflichten und berechtigte Nachweiszwecke bleiben vorbehalten.</p><p>Schütze dein Gerät und selbst versendete Berichte durch geeignete Zugangssperren und sichere Speicherorte. Die Transportverschlüsselung von E-Mails hängt von den beteiligten Anbietern ab; eine durchgehende Ende-zu-Ende-Verschlüsselung ist nicht zugesichert.</p></section>
-<section><h2>9. Deine Rechte</h2><p>Im gesetzlichen Rahmen hast du gegenüber Zeratas insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen. Zur Ausübung genügt eine Nachricht an <a href="mailto:support@zeratas.at">support@zeratas.at</a>. Außerdem kannst du dich bei der österreichischen Datenschutzbehörde beschweren: <a href="https://www.dsb.gv.at/" rel="noopener">www.dsb.gv.at</a>.</p><p>Da App-Einstellungen lokal auf deinem Gerät verbleiben, kannst du sie dort direkt kontrollieren. Für zahlungsbezogene Daten, die Google in eigener Verantwortung verarbeitet, wende dich zusätzlich an Google.</p></section>
-<section><h2>10. Änderungen</h2><p>Diese Erklärung wird angepasst, wenn sich Funktionen, Datenflüsse oder rechtliche Anforderungen ändern. Es gilt die auf dieser Seite veröffentlichte aktuelle Fassung.</p></section>
-</div>
-
-<div id="english" lang="en">
-<header><h1>Privacy Policy</h1><p><strong>Akku Wächter – Batterie-Alarm</strong> · Package <code>at.zeratas.batteryguard</code></p><p class="meta">Last updated: December 9, 2026 · App version 1.2.11</p></header>
-<section><h2>1. Controller and contact</h2><p>The controller for data processed by Zeratas is:<br><strong>Michael Hoppel</strong><br>Satzergraben 9<br>2193 Wilfersdorf<br>Austria<br>Email: <a href="mailto:support@zeratas.at">support@zeratas.at</a></p></section>
-<section><h2>2. Principle: local use without our own app server</h2><p>Akku Wächter – Batterie-Alarm requires no user account and contains no advertising, analytics, tracking or telemetry services. Zeratas operates no dedicated server or cloud synchronisation for this app. Battery data and app settings are not transmitted to Zeratas. The app itself uses no cookies.</p><p>Network access connected with the app is limited to optional Google Play billing and external functions that you explicitly initiate, such as opening the GitHub link or sending an email through an app of your choice.</p></section>
-<section><h2>3. Locally stored settings and deletion</h2><p>Warning levels, alarm sound selection, vibration and countdown settings, and color choices are stored exclusively on your device. Battery Guard excludes these app data from cloud backup. Android generally removes app-private data upon uninstallation. Audio files stored separately, emails already sent and external backups are not deleted as a result.</p></section>
-<section><h2>4. Battery monitoring and permissions</h2><ul>
+</ul>
+    <h3>5. Freiwillige Spenden über Google Play</h3>
+    <p>Optionale Spenden werden über Google Play Billing abgewickelt. Beim Öffnen des Spendenbereichs ruft die App Produktinformationen und Preise von Google Play ab. Zur Kaufabwicklung verarbeitet die App technische Angaben wie Produkt-ID, Kaufstatus und Kauftoken; das Kauftoken wird verwendet, um abgeschlossene Spenden zu konsumieren und erneute Spenden zu ermöglichen. Battery Guard speichert diese Kaufangaben nicht dauerhaft in den App-Einstellungen.</p>
+    <p>Die App erhält und speichert keine Karten-, Bankkonto- oder sonstigen Zahlungsdaten. Google verarbeitet die für den Kauf erforderlichen Daten in eigener Verantwortung nach den Google-Play-Bedingungen und der <a href="https://policies.google.com/privacy?hl=de" rel="noopener">Google-Datenschutzerklärung</a>. Alle App-Funktionen bleiben unabhängig von einer Spende verfügbar.</p>
+    <h3>6. Support, Vorschläge und Diagnoseberichte</h3>
+    <p>Ein Diagnosebericht wird nicht automatisch versendet. Erst wenn du ihn ausdrücklich teilst, wird er an eine von dir gewählte E-Mail-App übergeben. Er kann App-Version, Android-Version, Gerätehersteller und -modell, Build-Kennung, lokale Einstellungen, Namen und Verweise ausgewählter Alarmtöne sowie aktuelle Protokolle des App-Prozesses enthalten. Prüfe diese Informationen vor dem Absenden.</p>
+    <p>Wenn du uns per E-Mail kontaktierst, erhalten wir deine Absenderadresse und die von dir übermittelten Inhalte. Wir verarbeiten diese Angaben ausschließlich zur Bearbeitung deiner Anfrage, für Support und zur Fehleranalyse. Rechtsgrundlagen sind – je nach Inhalt – die Durchführung vorvertraglicher oder vertraglicher Maßnahmen auf deine Anfrage sowie unser berechtigtes Interesse an Support, Fehlerbehebung und Missbrauchsverhinderung (Art. 6 Abs. 1 lit. b und f DSGVO).</p>
+    <h3>7. Externe Dienste und Empfänger</h3>
+    <p>Für freiwillige Zahlungen gilt die <a href="https://policies.google.com/privacy?hl=de" rel="noopener">Google-Datenschutzerklärung</a>. Wenn du einen Diagnosebericht oder eine Supportanfrage versendest, werden die Daten durch deinen und unseren E-Mail-Anbieter verarbeitet. Der GitHub-Link öffnet erst nach deinem Antippen die GitHub-Seite in einer externen App oder einem Browser; dabei gilt zusätzlich die <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
+    <p>Eine automatische Übermittlung an diese Dienste durch Battery Guard findet nicht statt. Eine Verbindung entsteht erst durch die entsprechende Funktion beziehungsweise deine ausdrückliche Aktion.</p>
+    <h3>8. Speicherdauer und Datensicherheit</h3>
+    <p>Lokale App-Daten verbleiben auf deinem Gerät, bis du die App-Daten löschst oder die App deinstallierst. Support- und Diagnose-E-Mails bewahren wir nur so lange auf, wie dies für die Bearbeitung, anschließenden Support, Nachweiszwecke oder gesetzliche Aufbewahrungspflichten erforderlich ist. Du kannst über die oben genannte Kontaktadresse eine Löschung anfragen; gesetzliche Pflichten und berechtigte Nachweiszwecke bleiben vorbehalten.</p>
+    <p>Schütze dein Gerät und selbst versendete Berichte durch geeignete Zugangssperren und sichere Speicherorte. Die Transportverschlüsselung von E-Mails hängt von den beteiligten Anbietern ab; eine durchgehende Ende-zu-Ende-Verschlüsselung ist nicht zugesichert.</p>
+    <h3>9. Deine Rechte</h3>
+    <p>Im gesetzlichen Rahmen hast du gegenüber Zeratas insbesondere das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen. Zur Ausübung genügt eine Nachricht an <a href="mailto:support@zeratas.at">support@zeratas.at</a>. Außerdem kannst du dich bei der österreichischen Datenschutzbehörde beschweren: <a href="https://www.dsb.gv.at/" rel="noopener">www.dsb.gv.at</a>.</p>
+    <p>Da App-Einstellungen lokal auf deinem Gerät verbleiben, kannst du sie dort direkt kontrollieren. Für zahlungsbezogene Daten, die Google in eigener Verantwortung verarbeitet, wende dich zusätzlich an Google.</p>
+    <h3>10. Änderungen</h3>
+    <p>Diese Erklärung wird angepasst, wenn sich Funktionen, Datenflüsse oder rechtliche Anforderungen ändern. Es gilt die auf dieser Seite veröffentlichte aktuelle Fassung.</p>
+  </section>
+  <section id="english" class="lang" lang="en">
+    <h2>Privacy policy</h2>
+    <h3>1. Controller and contact</h3>
+    <p>The controller for data processed by Zeratas is:<br/><strong>Michael Hoppel</strong><br/>Satzergraben 9<br/>2193 Wilfersdorf<br/>Austria<br/>Email: <a href="mailto:support@zeratas.at">support@zeratas.at</a></p>
+    <h3>2. Principle: local use without our own app server</h3>
+    <p>Akku Wächter – Batterie-Alarm requires no user account and contains no advertising, analytics, tracking or telemetry services. Zeratas operates no dedicated server or cloud synchronisation for this app. Battery data and app settings are not transmitted to Zeratas. The app itself uses no cookies.</p>
+    <p>Network access connected with the app is limited to optional Google Play billing and external functions that you explicitly initiate, such as opening the GitHub link or sending an email through an app of your choice.</p>
+    <h3>3. Locally stored settings and deletion</h3>
+    <p>Warning levels, alarm sound selection, vibration and countdown settings, and color choices are stored exclusively on your device. Battery Guard excludes these app data from cloud backup. Android generally removes app-private data upon uninstallation. Audio files stored separately, emails already sent and external backups are not deleted as a result.</p>
+    <h3>4. Battery monitoring and permissions</h3>
+    <ul>
 <li><strong>Foreground service and notifications:</strong> background battery monitoring, display of the current status and delivery of alerts.</li>
 <li><strong>Start after reboot and app updates:</strong> resumes battery monitoring without requiring you to reopen the app.</li>
 <li><strong>Vibration:</strong> vibration alerts when a warning level is reached.</li>
 <li><strong>Audio files selected by you:</strong> only when you choose a custom alarm sound. The file is played locally only.</li>
 <li><strong>Google Play Billing:</strong> technical processing of optional donations when you open the donation area. The billing library may use system-level network permissions for this purpose. No battery data or app settings are transmitted through this process.</li>
-</ul></section>
-<section><h2>5. Voluntary donations via Google Play</h2><p>Optional donations are processed through Google Play Billing. When you open the donation area, the app retrieves product information and prices from Google Play. To process purchases, the app handles technical data such as the product ID, purchase state and purchase token; the token is used to consume completed donations and allow repeat donations. Battery Guard does not permanently store these purchase details in the app settings.</p><p>The app does not receive or store card, bank account or other payment details. Google processes the data required for the purchase under its own responsibility and according to the Google Play terms and <a href="https://policies.google.com/privacy?hl=en" rel="noopener">Google Privacy Policy</a>. All app features remain available regardless of a donation.</p></section>
-<section><h2>6. Support, suggestions and diagnostic reports</h2><p>No diagnostic report is sent automatically. Only if you explicitly share it is it passed to an email app of your choice. It may include the app version, Android version, device manufacturer and model, build identifier, local settings, names and references of selected alarm sounds, and recent logs from the app process. Review this information before sending it.</p><p>If you contact us by email, we receive your sender address and the content you provide. We process this information solely to handle your request, provide support and analyse errors. Depending on the content, the legal bases are steps at your request prior to or under a contract and our legitimate interests in support, troubleshooting and abuse prevention (Article 6(1)(b) and (f) GDPR).</p></section>
-<section><h2>7. External services and recipients</h2><p>The <a href="https://policies.google.com/privacy?hl=en" rel="noopener">Google Privacy Policy</a> applies to voluntary payments. If you send a diagnostic report or support request, the data is processed by your and our email providers. The GitHub link opens the GitHub page in an external app or browser only after you tap it; the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a> also applies.</p><p>Battery Guard does not automatically transmit data to these services. A connection is established only through the relevant function or your explicit action.</p></section>
-<section><h2>8. Retention and data security</h2><p>Local app data remains on your device until you clear the app data or uninstall the app. We retain support and diagnostic emails only as long as required for handling your request, follow-up support, documentation or legal retention obligations. You may request deletion through the contact address above, subject to legal obligations and legitimate documentation needs.</p><p>Protect your device and any reports you send with appropriate access controls and secure storage. Email transport encryption depends on the providers involved; end-to-end encryption is not promised.</p></section>
-<section><h2>9. Your rights</h2><p>Subject to applicable law, you have rights including access, rectification, erasure, restriction of processing, data portability and objection to processing based on legitimate interests. To exercise them, contact <a href="mailto:support@zeratas.at">support@zeratas.at</a>. You may also lodge a complaint with the Austrian Data Protection Authority: <a href="https://www.dsb.gv.at/" rel="noopener">www.dsb.gv.at</a>.</p><p>Because app settings remain local to your device, you can control them directly there. For payment-related data processed by Google under its own responsibility, also contact Google.</p></section>
-<section><h2>10. Changes</h2><p>This policy is updated when features, data flows or legal requirements change. The current version published on this page applies.</p></section>
-</div>
-<footer>Zeratas · <a href="mailto:support@zeratas.at">support@zeratas.at</a></footer>
+</ul>
+    <h3>5. Voluntary donations via Google Play</h3>
+    <p>Optional donations are processed through Google Play Billing. When you open the donation area, the app retrieves product information and prices from Google Play. To process purchases, the app handles technical data such as the product ID, purchase state and purchase token; the token is used to consume completed donations and allow repeat donations. Battery Guard does not permanently store these purchase details in the app settings.</p>
+    <p>The app does not receive or store card, bank account or other payment details. Google processes the data required for the purchase under its own responsibility and according to the Google Play terms and <a href="https://policies.google.com/privacy?hl=en" rel="noopener">Google Privacy Policy</a>. All app features remain available regardless of a donation.</p>
+    <h3>6. Support, suggestions and diagnostic reports</h3>
+    <p>No diagnostic report is sent automatically. Only if you explicitly share it is it passed to an email app of your choice. It may include the app version, Android version, device manufacturer and model, build identifier, local settings, names and references of selected alarm sounds, and recent logs from the app process. Review this information before sending it.</p>
+    <p>If you contact us by email, we receive your sender address and the content you provide. We process this information solely to handle your request, provide support and analyse errors. Depending on the content, the legal bases are steps at your request prior to or under a contract and our legitimate interests in support, troubleshooting and abuse prevention (Article 6(1)(b) and (f) GDPR).</p>
+    <h3>7. External services and recipients</h3>
+    <p>The <a href="https://policies.google.com/privacy?hl=en" rel="noopener">Google Privacy Policy</a> applies to voluntary payments. If you send a diagnostic report or support request, the data is processed by your and our email providers. The GitHub link opens the GitHub page in an external app or browser only after you tap it; the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a> also applies.</p>
+    <p>Battery Guard does not automatically transmit data to these services. A connection is established only through the relevant function or your explicit action.</p>
+    <h3>8. Retention and data security</h3>
+    <p>Local app data remains on your device until you clear the app data or uninstall the app. We retain support and diagnostic emails only as long as required for handling your request, follow-up support, documentation or legal retention obligations. You may request deletion through the contact address above, subject to legal obligations and legitimate documentation needs.</p>
+    <p>Protect your device and any reports you send with appropriate access controls and secure storage. Email transport encryption depends on the providers involved; end-to-end encryption is not promised.</p>
+    <h3>9. Your rights</h3>
+    <p>Subject to applicable law, you have rights including access, rectification, erasure, restriction of processing, data portability and objection to processing based on legitimate interests. To exercise them, contact <a href="mailto:support@zeratas.at">support@zeratas.at</a>. You may also lodge a complaint with the Austrian Data Protection Authority: <a href="https://www.dsb.gv.at/" rel="noopener">www.dsb.gv.at</a>.</p>
+    <p>Because app settings remain local to your device, you can control them directly there. For payment-related data processed by Google under its own responsibility, also contact Google.</p>
+    <h3>10. Changes</h3>
+    <p>This policy is updated when features, data flows or legal requirements change. The current version published on this page applies.</p>
+  </section>
 </main>
-<script>
-(function () {
-  var links = document.querySelectorAll("[data-language]");
-  var panels = { de: document.getElementById("deutsch"), en: document.getElementById("english") };
-  function selectLanguage(language, updateHash) {
-    var selected = language === "en" ? "en" : "de";
-    panels.de.hidden = selected !== "de";
-    panels.en.hidden = selected !== "en";
-    document.documentElement.lang = selected;
-    document.title = selected === "en"
-      ? "Privacy · Akku Wächter – Batterie-Alarm · Zeratas"
-      : "Datenschutz · Akku Wächter – Batterie-Alarm · Zeratas";
-    links.forEach(function (link) {
-      link.setAttribute("aria-current", link.dataset.language === selected ? "true" : "false");
-    });
-    if (updateHash) history.replaceState(null, "", selected === "en" ? "#english" : "#deutsch");
-  }
-  links.forEach(function (link) {
-    link.addEventListener("click", function (event) {
-      event.preventDefault();
-      selectLanguage(link.dataset.language, true);
-    });
-  });
-  var initial = location.hash === "#english" || (location.hash !== "#deutsch" && navigator.language.toLowerCase().indexOf("en") === 0) ? "en" : "de";
-  selectLanguage(initial, false);
-}());
-</script>
-</body></html>
+</body>
+</html>
